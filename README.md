@@ -4,7 +4,7 @@ Projeto acadêmico (PIM) em C integrado ao PostgreSQL usando libpq.
 Esta pasta (`pim-sistema-pablo`) é a minha cópia de trabalho, baseada no projeto do grupo (`PIM_SISTEMA`).
 
 > Nunca escreva a senha do servidor neste arquivo, no código ou no Git.
-> Aqui ela aparece como `pablo0809`.
+> Aqui ela aparece como `senha-servidor`.
 
 ## Funcionalidades
 
